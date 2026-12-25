@@ -52,7 +52,7 @@ freq = np.bincount(y_train) / len(y_train)           # ~80 % / ~20 %
 weights = (1 - freq) / np.sum(1 - freq)
 dict_weights = {0: weights[0], 1: weights[1]}        # classe rare = poids fort
 
-smote = SMOTE(sampling_strategy=0.7, random_state=SEED)
+smote = SMOTE(sampling_strategy=1.0, random_state=SEED)
 X_train_resampled, y_train_resampled = smote.fit_resample(X_train_final, y_train)
 
 # --------------------- 4. Entraînement + métriques --------------------- #
