@@ -4,7 +4,7 @@
 
 Pipeline MLOps de bout en bout pour prédire le départ des clients d'une banque (*churn*). Le code est versionné avec Git, les données et les modèles avec DVC, et chaque push ré-entraîne les modèles automatiquement.
 
-## Fonctionnement
+## Fonctionnement:
 
 À chaque push, GitHub Actions :
 
@@ -20,7 +20,7 @@ Pipeline MLOps de bout en bout pour prédire le départ des clients d'une banque
 | `data/` et `models/` | Backblaze B2 (API S3), via DVC |
 | Clés d'accès B2 | Secrets GitHub et `.dvc/config.local` (non versionné) |
 
-## Structure
+## Structure:
 
 ```
 ├── .dvc/config               # adresse du remote B2 (aucun secret)
@@ -31,7 +31,7 @@ Pipeline MLOps de bout en bout pour prédire le départ des clients d'une banque
 └── script.py                 # entraînement et évaluation
 ```
 
-## Résultats
+## Résultats:
 
 Random Forest (300 arbres, profondeur maximale 10), avec trois façons de traiter le déséquilibre des classes :
 
